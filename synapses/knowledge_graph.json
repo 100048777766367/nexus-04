@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "South",
-        "Wales Corporate",
         "Yeoman",
         "Yeoman (F)",
         "during World",
@@ -99,10 +97,11 @@
         "the 2012",
         "Duchess Richmond",
         "Bravo",
-        "Bravo November"
+        "Bravo November",
+        "Lanslevillard:",
+        "former commune"
     ],
     "edges": [
-        "Con --[poder]--> (Salvador album):",
         "Released --[2003,]--> won the",
         "Devin --[mesoraco:]--> Devin Douglas",
         "Tower --[theater]--> (Pennsylvania): The",
@@ -251,6 +250,7 @@
         "Lise --[olivier:]--> Lise Olivier",
         "She --[participated]--> the 2012",
         "Mary --[fitzroy,]--> Duchess Richmond",
-        "Bravo --[november:]--> Bravo November"
+        "Bravo --[november:]--> Bravo November",
+        "Lanslevillard: --[lanslevillard]--> former commune"
     ]
 }
