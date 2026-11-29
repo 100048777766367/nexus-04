@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Yeoman",
-        "Yeoman (F)",
         "during World",
         "Taste",
         "Sin: Taste",
@@ -99,10 +97,11 @@
         "Bravo",
         "Bravo November",
         "Lanslevillard:",
-        "former commune"
+        "former commune",
+        "Alien",
+        "Alien 2004"
     ],
     "edges": [
-        "Released --[2003,]--> won the",
         "Devin --[mesoraco:]--> Devin Douglas",
         "Tower --[theater]--> (Pennsylvania): The",
         "Cheng --[kai-nam:]--> Gary Cheng",
@@ -251,6 +250,7 @@
         "She --[participated]--> the 2012",
         "Mary --[fitzroy,]--> Duchess Richmond",
         "Bravo --[november:]--> Bravo November",
-        "Lanslevillard: --[lanslevillard]--> former commune"
+        "Lanslevillard: --[lanslevillard]--> former commune",
+        "Alien --[51:]--> Alien 2004"
     ]
 }
