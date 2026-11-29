@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "during World",
-        "Taste",
         "Sin: Taste",
         "Satan",
         "Holiday (band):",
@@ -99,10 +97,11 @@
         "Lanslevillard:",
         "former commune",
         "Alien",
-        "Alien 2004"
+        "Alien 2004",
+        "Walther",
+        "(16J): The"
     ],
     "edges": [
-        "Devin --[mesoraco:]--> Devin Douglas",
         "Tower --[theater]--> (Pennsylvania): The",
         "Cheng --[kai-nam:]--> Gary Cheng",
         "Youth --[pledge]--> Museum: The",
@@ -251,6 +250,7 @@
         "Mary --[fitzroy,]--> Duchess Richmond",
         "Bravo --[november:]--> Bravo November",
         "Lanslevillard: --[lanslevillard]--> former commune",
-        "Alien --[51:]--> Alien 2004"
+        "Alien --[51:]--> Alien 2004",
+        "Walther --[lg400]--> (16J): The"
     ]
 }
