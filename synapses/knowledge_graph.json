@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sin: Taste",
-        "Satan",
         "Holiday (band):",
         "X-man",
         "show): X-Man",
@@ -99,10 +97,11 @@
         "Alien",
         "Alien 2004",
         "Walther",
-        "(16J): The"
+        "(16J): The",
+        "Tord",
+        "Tord Göran"
     ],
     "edges": [
-        "Tower --[theater]--> (Pennsylvania): The",
         "Cheng --[kai-nam:]--> Gary Cheng",
         "Youth --[pledge]--> Museum: The",
         "Saint-joseph-de-rivière: --[saint-joseph-de-rivière]--> commune the",
@@ -251,6 +250,7 @@
         "Bravo --[november:]--> Bravo November",
         "Lanslevillard: --[lanslevillard]--> former commune",
         "Alien --[51:]--> Alien 2004",
-        "Walther --[lg400]--> (16J): The"
+        "Walther --[lg400]--> (16J): The",
+        "Tord --[andersson:]--> Tord Göran"
     ]
 }
