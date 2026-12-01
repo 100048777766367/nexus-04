@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Holiday (band):",
-        "X-man",
-        "show): X-Man",
-        "Fiat",
-        "The Fiat",
-        "Hms",
         "Margarita: HMS",
         "She",
         "been built",
@@ -99,12 +93,15 @@
         "Walther",
         "(16J): The",
         "Tord",
-        "Tord Göran"
+        "Tord Göran",
+        "Markus",
+        "Markus Ralser",
+        "His",
+        "research interest",
+        "Also",
+        "for"
     ],
     "edges": [
-        "Cheng --[kai-nam:]--> Gary Cheng",
-        "Youth --[pledge]--> Museum: The",
-        "Saint-joseph-de-rivière: --[saint-joseph-de-rivière]--> commune the",
         "Saint --[serapion]--> (Zurbarán): Saint",
         "Nexus-04: --[phân]--> bào quy",
         "Marco --[albarello:]--> Marco Albarello",
@@ -251,6 +248,9 @@
         "Lanslevillard: --[lanslevillard]--> former commune",
         "Alien --[51:]--> Alien 2004",
         "Walther --[lg400]--> (16J): The",
-        "Tord --[andersson:]--> Tord Göran"
+        "Tord --[andersson:]--> Tord Göran",
+        "Markus --[ralser:]--> Markus Ralser",
+        "His --[main]--> research interest",
+        "Also --[known]--> for"
     ]
 }
