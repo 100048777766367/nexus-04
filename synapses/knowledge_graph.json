@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Margarita: HMS",
-        "She",
-        "been built",
         "Ernakulam",
         "railway station:",
         "Reda",
@@ -99,11 +96,12 @@
         "His",
         "research interest",
         "Also",
-        "for"
+        "for",
+        "Abingdon",
+        "Boat Club:",
+        "has strong"
     ],
     "edges": [
-        "Saint --[serapion]--> (Zurbarán): Saint",
-        "Nexus-04: --[phân]--> bào quy",
         "Marco --[albarello:]--> Marco Albarello",
         "Was --[born]--> Aosta",
         "Økaw --[arkitekter:]--> ØKAW Arkitekter",
@@ -251,6 +249,8 @@
         "Tord --[andersson:]--> Tord Göran",
         "Markus --[ralser:]--> Markus Ralser",
         "His --[main]--> research interest",
-        "Also --[known]--> for"
+        "Also --[known]--> for",
+        "Abingdon --[school]--> Boat Club:",
+        "The --[club]--> has strong"
     ]
 }
