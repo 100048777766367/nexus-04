@@ -102,7 +102,6 @@
         "has strong"
     ],
     "edges": [
-        "Marco --[albarello:]--> Marco Albarello",
         "Was --[born]--> Aosta",
         "Økaw --[arkitekter:]--> ØKAW Arkitekter",
         "2017, --[partners]--> are Tom",
@@ -251,6 +250,7 @@
         "His --[main]--> research interest",
         "Also --[known]--> for",
         "Abingdon --[school]--> Boat Club:",
-        "The --[club]--> has strong"
+        "The --[club]--> has strong",
+        "Nexus-04: --[phân]--> bào quy"
     ]
 }
