@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "three books",
-        "Septet:",
         "Story Hong",
         "Mate",
         "Mate Dick",
@@ -99,10 +97,11 @@
         "Helen",
         "Helen Potrebenko",
         "Her",
-        "were noted"
+        "were noted",
+        "Mount",
+        "Mausoleum: The"
     ],
     "edges": [
-        "2017, --[partners]--> are Tom",
         "Hms --[falcon]--> (1899): HMS",
         "Tormenta: --[tormenta]--> Brazilian fantasy",
         "Burly: --[burly]--> rural locality",
@@ -251,6 +250,7 @@
         "The --[club]--> has strong",
         "Nexus-04: --[phân]--> bào quy",
         "Helen --[potrebenko:]--> Helen Potrebenko",
-        "Her --[books]--> were noted"
+        "Her --[books]--> were noted",
+        "Mount --[holly]--> Mausoleum: The"
     ]
 }
