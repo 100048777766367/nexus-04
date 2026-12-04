@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Ernakulam",
-        "railway station:",
-        "Reda",
-        "Reda Mansour",
         "three books",
         "Septet:",
         "Story Hong",
@@ -99,11 +95,13 @@
         "for",
         "Abingdon",
         "Boat Club:",
-        "has strong"
+        "has strong",
+        "Helen",
+        "Helen Potrebenko",
+        "Her",
+        "were noted"
     ],
     "edges": [
-        "Was --[born]--> Aosta",
-        "Økaw --[arkitekter:]--> ØKAW Arkitekter",
         "2017, --[partners]--> are Tom",
         "Hms --[falcon]--> (1899): HMS",
         "Tormenta: --[tormenta]--> Brazilian fantasy",
@@ -251,6 +249,8 @@
         "Also --[known]--> for",
         "Abingdon --[school]--> Boat Club:",
         "The --[club]--> has strong",
-        "Nexus-04: --[phân]--> bào quy"
+        "Nexus-04: --[phân]--> bào quy",
+        "Helen --[potrebenko:]--> Helen Potrebenko",
+        "Her --[books]--> were noted"
     ]
 }
