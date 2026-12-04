@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Story Hong",
-        "Mate",
         "Mate Dick",
         "his prospecting",
         "Bessie",
@@ -99,10 +97,11 @@
         "Her",
         "were noted",
         "Mount",
-        "Mausoleum: The"
+        "Mausoleum: The",
+        "Portland",
+        "facility: The"
     ],
     "edges": [
-        "Hms --[falcon]--> (1899): HMS",
         "Tormenta: --[tormenta]--> Brazilian fantasy",
         "Burly: --[burly]--> rural locality",
         "Point --[view]--> (Passmore): Point",
@@ -251,6 +250,7 @@
         "Nexus-04: --[phân]--> bào quy",
         "Helen --[potrebenko:]--> Helen Potrebenko",
         "Her --[books]--> were noted",
-        "Mount --[holly]--> Mausoleum: The"
+        "Mount --[holly]--> Mausoleum: The",
+        "Portland --[ice]--> facility: The"
     ]
 }
