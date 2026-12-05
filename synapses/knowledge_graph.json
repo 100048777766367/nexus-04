@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "bào quy",
-        "Maria",
         "Sandulli: Maria",
         "been judge",
         "Hoffman's",
@@ -99,10 +97,11 @@
         "(Alcona County):",
         "Km)",
         "Alcona County",
-        "branch rises"
+        "branch rises",
+        "Cladaster:",
+        "genus echinoderms"
     ],
     "edges": [
-        "Andrzej --[cwojdziński:]--> Andrzej Cwojdziński",
         "Das --[currently]--> professor Computer",
         "Clair --[endowed]--> Chair Missouri",
         "Justice --[and]--> Her Brothers:",
@@ -251,6 +250,7 @@
         "Portland --[ice]--> facility: The",
         "Black --[river]--> (Alcona County):",
         "Km) --[river]--> Alcona County",
-        "The --[main]--> branch rises"
+        "The --[main]--> branch rises",
+        "Cladaster: --[cladaster]--> genus echinoderms"
     ]
 }
