@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "Mate Dick",
-        "his prospecting",
-        "Bessie",
-        "Elizabeth Mary",
-        "Nexus-04:",
         "bào quy",
         "Maria",
         "Sandulli: Maria",
@@ -99,12 +94,14 @@
         "Mount",
         "Mausoleum: The",
         "Portland",
-        "facility: The"
+        "facility: The",
+        "Black",
+        "(Alcona County):",
+        "Km)",
+        "Alcona County",
+        "branch rises"
     ],
     "edges": [
-        "Tormenta: --[tormenta]--> Brazilian fantasy",
-        "Burly: --[burly]--> rural locality",
-        "Point --[view]--> (Passmore): Point",
         "Andrzej --[cwojdziński:]--> Andrzej Cwojdziński",
         "Das --[currently]--> professor Computer",
         "Clair --[endowed]--> Chair Missouri",
@@ -251,6 +248,9 @@
         "Helen --[potrebenko:]--> Helen Potrebenko",
         "Her --[books]--> were noted",
         "Mount --[holly]--> Mausoleum: The",
-        "Portland --[ice]--> facility: The"
+        "Portland --[ice]--> facility: The",
+        "Black --[river]--> (Alcona County):",
+        "Km) --[river]--> Alcona County",
+        "The --[main]--> branch rises"
     ]
 }
