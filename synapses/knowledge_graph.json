@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bebearia",
-        "Bebearia laetitioides",
         "Found",
         "eastern part",
         "California",
@@ -99,10 +97,11 @@
         "Scy-chazelles:",
         "built Mont",
         "2020",
-        "East storms:"
+        "East storms:",
+        "Balmaceda",
+        "Balmaceda genus"
     ],
     "edges": [
-        "Novelsis: --[novelsis]--> genus beetles",
         "Janline: --[janline]--> (ジャンライン) Mahjong",
         "The --[game]--> was released",
         "Bela, --[ajdovščina:]--> Bela small",
@@ -251,6 +250,7 @@
         "Cladaster: --[cladaster]--> genus echinoderms",
         "Scy-chazelles: --[scy-chazelles]--> commune the",
         "The --[town]--> built Mont",
-        "2020 --[middle]--> East storms:"
+        "2020 --[middle]--> East storms:",
+        "Balmaceda --[(spider):]--> Balmaceda genus"
     ]
 }
