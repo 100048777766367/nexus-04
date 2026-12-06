@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hoffman's",
-        "Hoffman's Playland",
         "Bebearia",
         "Bebearia laetitioides",
         "Found",
@@ -99,10 +97,11 @@
         "Cladaster:",
         "genus echinoderms",
         "Scy-chazelles:",
-        "built Mont"
+        "built Mont",
+        "2020",
+        "East storms:"
     ],
     "edges": [
-        "Justice --[and]--> Her Brothers:",
         "Novelsis: --[novelsis]--> genus beetles",
         "Janline: --[janline]--> (ジャンライン) Mahjong",
         "The --[game]--> was released",
@@ -251,6 +250,7 @@
         "The --[main]--> branch rises",
         "Cladaster: --[cladaster]--> genus echinoderms",
         "Scy-chazelles: --[scy-chazelles]--> commune the",
-        "The --[town]--> built Mont"
+        "The --[town]--> built Mont",
+        "2020 --[middle]--> East storms:"
     ]
 }
