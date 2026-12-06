@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sandulli: Maria",
-        "been judge",
         "Hoffman's",
         "Hoffman's Playland",
         "Bebearia",
@@ -99,11 +97,11 @@
         "Alcona County",
         "branch rises",
         "Cladaster:",
-        "genus echinoderms"
+        "genus echinoderms",
+        "Scy-chazelles:",
+        "built Mont"
     ],
     "edges": [
-        "Das --[currently]--> professor Computer",
-        "Clair --[endowed]--> Chair Missouri",
         "Justice --[and]--> Her Brothers:",
         "Novelsis: --[novelsis]--> genus beetles",
         "Janline: --[janline]--> (ジャンライン) Mahjong",
@@ -251,6 +249,8 @@
         "Black --[river]--> (Alcona County):",
         "Km) --[river]--> Alcona County",
         "The --[main]--> branch rises",
-        "Cladaster: --[cladaster]--> genus echinoderms"
+        "Cladaster: --[cladaster]--> genus echinoderms",
+        "Scy-chazelles: --[scy-chazelles]--> commune the",
+        "The --[town]--> built Mont"
     ]
 }
