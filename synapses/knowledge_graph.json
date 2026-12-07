@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Found",
-        "eastern part",
         "California",
         "Insurance: The",
         "Ours",
@@ -99,10 +97,11 @@
         "2020",
         "East storms:",
         "Balmaceda",
-        "Balmaceda genus"
+        "Balmaceda genus",
+        "Greg",
+        "(American musician):"
     ],
     "edges": [
-        "Janline: --[janline]--> (ジャンライン) Mahjong",
         "The --[game]--> was released",
         "Bela, --[ajdovščina:]--> Bela small",
         "Peter --[parker]--> (physician): Peter",
@@ -251,6 +250,7 @@
         "Scy-chazelles: --[scy-chazelles]--> commune the",
         "The --[town]--> built Mont",
         "2020 --[middle]--> East storms:",
-        "Balmaceda --[(spider):]--> Balmaceda genus"
+        "Balmaceda --[(spider):]--> Balmaceda genus",
+        "Greg --[lawson]--> (American musician):"
     ]
 }
