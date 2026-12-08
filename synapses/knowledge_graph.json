@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Insurance: The",
-        "Ours",
         "Jura: ours",
         "Rescue",
         "The Agreement",
@@ -99,10 +97,11 @@
         "Balmaceda genus",
         "Greg",
         "(American musician):",
-        "New York:"
+        "New York:",
+        "Koichi",
+        "(politician): Koichi"
     ],
     "edges": [
-        "Bela, --[ajdovščina:]--> Bela small",
         "Peter --[parker]--> (physician): Peter",
         "Jesus --[christus]--> nostra salus:",
         "First --[confirmed]--> have",
@@ -251,6 +250,7 @@
         "2020 --[middle]--> East storms:",
         "Balmaceda --[(spider):]--> Balmaceda genus",
         "Greg --[lawson]--> (American musician):",
-        "The --[shul]--> New York:"
+        "The --[shul]--> New York:",
+        "Koichi --[kishi]--> (politician): Koichi"
     ]
 }
