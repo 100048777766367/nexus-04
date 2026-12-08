@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "California",
         "Insurance: The",
         "Ours",
         "Jura: ours",
@@ -99,10 +98,10 @@
         "Balmaceda",
         "Balmaceda genus",
         "Greg",
-        "(American musician):"
+        "(American musician):",
+        "New York:"
     ],
     "edges": [
-        "The --[game]--> was released",
         "Bela, --[ajdovščina:]--> Bela small",
         "Peter --[parker]--> (physician): Peter",
         "Jesus --[christus]--> nostra salus:",
@@ -251,6 +250,7 @@
         "The --[town]--> built Mont",
         "2020 --[middle]--> East storms:",
         "Balmaceda --[(spider):]--> Balmaceda genus",
-        "Greg --[lawson]--> (American musician):"
+        "Greg --[lawson]--> (American musician):",
+        "The --[shul]--> New York:"
     ]
 }
