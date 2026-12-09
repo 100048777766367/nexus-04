@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The Agreement",
-        "Western",
         "rhinoceros: The",
         "Archduchess",
         "Franziska Austria",
@@ -99,10 +97,11 @@
         "Koichi",
         "(politician): Koichi",
         "Bolinopsis",
-        "Bolinopsis infundibulum,"
+        "Bolinopsis infundibulum,",
+        "Texas",
+        "and Human"
     ],
     "edges": [
-        "Jesus --[christus]--> nostra salus:",
         "First --[confirmed]--> have",
         "Mikołaj --[rej:]--> Mikołaj Rej",
         "Herbie --[arthur:]--> William John",
@@ -251,6 +250,7 @@
         "Greg --[lawson]--> (American musician):",
         "The --[shul]--> New York:",
         "Koichi --[kishi]--> (politician): Koichi",
-        "Bolinopsis --[infundibulum:]--> Bolinopsis infundibulum,"
+        "Bolinopsis --[infundibulum:]--> Bolinopsis infundibulum,",
+        "Texas --[health]--> and Human"
     ]
 }
