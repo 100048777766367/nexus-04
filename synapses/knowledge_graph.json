@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jura: ours",
-        "Rescue",
         "The Agreement",
         "Western",
         "rhinoceros: The",
@@ -99,10 +97,11 @@
         "(American musician):",
         "New York:",
         "Koichi",
-        "(politician): Koichi"
+        "(politician): Koichi",
+        "Bolinopsis",
+        "Bolinopsis infundibulum,"
     ],
     "edges": [
-        "Peter --[parker]--> (physician): Peter",
         "Jesus --[christus]--> nostra salus:",
         "First --[confirmed]--> have",
         "Mikołaj --[rej:]--> Mikołaj Rej",
@@ -251,6 +250,7 @@
         "Balmaceda --[(spider):]--> Balmaceda genus",
         "Greg --[lawson]--> (American musician):",
         "The --[shul]--> New York:",
-        "Koichi --[kishi]--> (politician): Koichi"
+        "Koichi --[kishi]--> (politician): Koichi",
+        "Bolinopsis --[infundibulum:]--> Bolinopsis infundibulum,"
     ]
 }
