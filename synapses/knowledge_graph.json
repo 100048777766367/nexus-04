@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "rhinoceros: The",
-        "Archduchess",
         "Franziska Austria",
         "Robert",
         "Robert Charles",
@@ -99,10 +97,11 @@
         "Bolinopsis",
         "Bolinopsis infundibulum,",
         "Texas",
-        "and Human"
+        "and Human",
+        "Hard",
+        "Hard Grind"
     ],
     "edges": [
-        "First --[confirmed]--> have",
         "Mikołaj --[rej:]--> Mikołaj Rej",
         "Herbie --[arthur:]--> William John",
         "San --[michele,]--> Cremona: San",
@@ -251,6 +250,7 @@
         "The --[shul]--> New York:",
         "Koichi --[kishi]--> (politician): Koichi",
         "Bolinopsis --[infundibulum:]--> Bolinopsis infundibulum,",
-        "Texas --[health]--> and Human"
+        "Texas --[health]--> and Human",
+        "Hard --[grind:]--> Hard Grind"
     ]
 }
