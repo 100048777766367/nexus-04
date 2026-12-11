@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Franziska Austria",
-        "Robert",
         "Robert Charles",
         "Henyey:",
         "George Henyey",
@@ -99,10 +97,11 @@
         "Texas",
         "and Human",
         "Hard",
-        "Hard Grind"
+        "Hard Grind",
+        "Peak",
+        "The Peak"
     ],
     "edges": [
-        "Mikołaj --[rej:]--> Mikołaj Rej",
         "Herbie --[arthur:]--> William John",
         "San --[michele,]--> Cremona: San",
         "Marksburg: --[the]--> Marksburg castle",
@@ -251,6 +250,7 @@
         "Koichi --[kishi]--> (politician): Koichi",
         "Bolinopsis --[infundibulum:]--> Bolinopsis infundibulum,",
         "Texas --[health]--> and Human",
-        "Hard --[grind:]--> Hard Grind"
+        "Hard --[grind:]--> Hard Grind",
+        "Peak --[tram:]--> The Peak"
     ]
 }
