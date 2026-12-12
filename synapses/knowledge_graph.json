@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "War: the",
-        "Fulvia",
         "Fulvia Bisi",
         "Adenocaulon",
         "Adenocaulon himalaicum",
@@ -99,10 +97,11 @@
         "Sultanpur",
         "Sultanpur Jala",
         "2011,",
-        "populatio"
+        "populatio",
+        "Roland-benoît",
+        "Roland-Benoît Jomphe"
     ],
     "edges": [
-        "Marksburg: --[the]--> Marksburg castle",
         "One --[the]--> principal sites",
         "Jute --[corporation]--> India: The",
         "Karl --[fischer]--> (chemist): Karl",
@@ -251,6 +250,7 @@
         "Hard --[grind:]--> Hard Grind",
         "Peak --[tram:]--> The Peak",
         "Sultanpur --[jala:]--> Sultanpur Jala",
-        "2011, --[has]--> populatio"
+        "2011, --[has]--> populatio",
+        "Roland-benoît --[jomphe:]--> Roland-Benoît Jomphe"
     ]
 }
