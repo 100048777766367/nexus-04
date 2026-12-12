@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Robert Charles",
-        "Henyey:",
-        "George Henyey",
-        "Great",
         "War: the",
         "Fulvia",
         "Fulvia Bisi",
@@ -99,11 +95,13 @@
         "Hard",
         "Hard Grind",
         "Peak",
-        "The Peak"
+        "The Peak",
+        "Sultanpur",
+        "Sultanpur Jala",
+        "2011,",
+        "populatio"
     ],
     "edges": [
-        "Herbie --[arthur:]--> William John",
-        "San --[michele,]--> Cremona: San",
         "Marksburg: --[the]--> Marksburg castle",
         "One --[the]--> principal sites",
         "Jute --[corporation]--> India: The",
@@ -251,6 +249,8 @@
         "Bolinopsis --[infundibulum:]--> Bolinopsis infundibulum,",
         "Texas --[health]--> and Human",
         "Hard --[grind:]--> Hard Grind",
-        "Peak --[tram:]--> The Peak"
+        "Peak --[tram:]--> The Peak",
+        "Sultanpur --[jala:]--> Sultanpur Jala",
+        "2011, --[has]--> populatio"
     ]
 }
