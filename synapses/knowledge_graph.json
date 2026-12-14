@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Our",
-        "Mount Carmel",
         "Africa",
         "Award: Africa",
         "Jacques",
@@ -99,10 +97,11 @@
         "2016 European",
         "Story: His",
         "About",
-        "emigrant"
+        "emigrant",
+        "Anatolia",
+        "Merzifon: The"
     ],
     "edges": [
-        "1935 --[published]--> method determine",
         "Coledale --[beck:]--> Coledale Beck",
         "Amanita --[arctica:]--> Amanita arctica",
         "Don --[guardian:]--> Donald",
@@ -251,6 +250,7 @@
         "Roland-benoît --[jomphe:]--> Roland-Benoît Jomphe",
         "Macedonia --[the]--> 2016 European",
         "His --[butler's]--> Story: His",
-        "About --[russian]--> emigrant"
+        "About --[russian]--> emigrant",
+        "Anatolia --[college]--> Merzifon: The"
     ]
 }
