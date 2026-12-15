@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Africa",
-        "Award: Africa",
         "Jacques",
         "Jacques Fouques-Duparc",
         "New",
@@ -99,10 +97,11 @@
         "About",
         "emigrant",
         "Anatolia",
-        "Merzifon: The"
+        "Merzifon: The",
+        "Molecules",
+        "Cells: Molecules"
     ],
     "edges": [
-        "Coledale --[beck:]--> Coledale Beck",
         "Amanita --[arctica:]--> Amanita arctica",
         "Don --[guardian:]--> Donald",
         "Guardian --[american]--> Republican Party",
@@ -251,6 +250,7 @@
         "Macedonia --[the]--> 2016 European",
         "His --[butler's]--> Story: His",
         "About --[russian]--> emigrant",
-        "Anatolia --[college]--> Merzifon: The"
+        "Anatolia --[college]--> Merzifon: The",
+        "Molecules --[and]--> Cells: Molecules"
     ]
 }
