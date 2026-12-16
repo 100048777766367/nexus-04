@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Gary",
-        "Gary Dell'Abate,",
         "Leucostele",
         "Leucostele skottsbergii",
         "The",
@@ -99,10 +97,11 @@
         "John",
         "(zoologist): John",
         "Was",
-        "expert the"
+        "expert the",
+        "Kidd-class",
+        "The Kidd-class"
     ],
     "edges": [
-        "Guardian --[american]--> Republican Party",
         "Void --[linux:]--> Void Linux",
         "Luteusin --[luteusin]--> azaphilone monoamine",
         "Millfield: --[millfield]--> public school",
@@ -251,6 +250,7 @@
         "Anatolia --[college]--> Merzifon: The",
         "Molecules --[and]--> Cells: Molecules",
         "John --[stephenson]--> (zoologist): John",
-        "Was --[leading]--> expert the"
+        "Was --[leading]--> expert the",
+        "Kidd-class --[destroyer:]--> The Kidd-class"
     ]
 }
