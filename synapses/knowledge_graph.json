@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Jacques",
-        "Jacques Fouques-Duparc",
-        "New",
-        "College: New",
         "Gary",
         "Gary Dell'Abate,",
         "Leucostele",
@@ -99,11 +95,13 @@
         "Anatolia",
         "Merzifon: The",
         "Molecules",
-        "Cells: Molecules"
+        "Cells: Molecules",
+        "John",
+        "(zoologist): John",
+        "Was",
+        "expert the"
     ],
     "edges": [
-        "Amanita --[arctica:]--> Amanita arctica",
-        "Don --[guardian:]--> Donald",
         "Guardian --[american]--> Republican Party",
         "Void --[linux:]--> Void Linux",
         "Luteusin --[luteusin]--> azaphilone monoamine",
@@ -251,6 +249,8 @@
         "His --[butler's]--> Story: His",
         "About --[russian]--> emigrant",
         "Anatolia --[college]--> Merzifon: The",
-        "Molecules --[and]--> Cells: Molecules"
+        "Molecules --[and]--> Cells: Molecules",
+        "John --[stephenson]--> (zoologist): John",
+        "Was --[leading]--> expert the"
     ]
 }
