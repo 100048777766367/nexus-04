@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "The",
         "Wess Quartet:",
         "Grimaucourt-près-sampigny:",
         "commune the",
@@ -99,10 +98,10 @@
         "Kidd-class",
         "The Kidd-class",
         "Empires",
-        "Sands: Empires"
+        "Sands: Empires",
+        "Tapes: with"
     ],
     "edges": [
-        "Luteusin --[luteusin]--> azaphilone monoamine",
         "Millfield: --[millfield]--> public school",
         "Christian --[walz:]--> Christian Walz",
         "Walz's --[music]--> mainly pop/soul",
@@ -251,6 +250,7 @@
         "John --[stephenson]--> (zoologist): John",
         "Was --[leading]--> expert the",
         "Kidd-class --[destroyer:]--> The Kidd-class",
-        "Empires --[the]--> Sands: Empires"
+        "Empires --[the]--> Sands: Empires",
+        "The --[montreal]--> Tapes: with"
     ]
 }
