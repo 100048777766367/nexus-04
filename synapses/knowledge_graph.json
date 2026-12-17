@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Wess Quartet:",
-        "Grimaucourt-près-sampigny:",
-        "commune the",
-        "Kaplan,",
         "Kaplan city",
         "was 4,600",
         "Mary",
@@ -99,11 +95,13 @@
         "The Kidd-class",
         "Empires",
         "Sands: Empires",
-        "Tapes: with"
+        "Tapes: with",
+        "Gobō,",
+        "Gobō city",
+        "May",
+        "the city"
     ],
     "edges": [
-        "Millfield: --[millfield]--> public school",
-        "Christian --[walz:]--> Christian Walz",
         "Walz's --[music]--> mainly pop/soul",
         "When --[young]--> Walz attended",
         "Himno --[aguascalientes:]--> The Anthem",
@@ -251,6 +249,8 @@
         "Was --[leading]--> expert the",
         "Kidd-class --[destroyer:]--> The Kidd-class",
         "Empires --[the]--> Sands: Empires",
-        "The --[montreal]--> Tapes: with"
+        "The --[montreal]--> Tapes: with",
+        "Gobō, --[wakayama:]--> Gobō city",
+        "May --[2024,]--> the city"
     ]
 }
