@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Songs",
-        "Songs Remember",
         "recording had",
         "Gaditano",
         "The Gaditano",
@@ -99,10 +97,11 @@
         "Weby:",
         "radio station",
         "Licensed",
-        "Florida, United"
+        "Florida, United",
+        "Villa",
+        "Villa Kerylos"
     ],
     "edges": [
-        "Simmons --[professor]--> Surgery the",
         "Pristinamycin --[iia:]--> Pristinamycin IIA",
         "Member --[the]--> streptogramin group",
         "International --[monitoring]--> Team: The",
@@ -251,6 +250,7 @@
         "Clifford --[house]--> historic house",
         "1874, --[the]--> house",
         "Weby: --[weby]--> radio station",
-        "Licensed --[milton,]--> Florida, United"
+        "Licensed --[milton,]--> Florida, United",
+        "Villa --[kerylos:]--> Villa Kerylos"
     ]
 }
