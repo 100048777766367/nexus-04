@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "Kaplan city",
-        "was 4,600",
-        "Mary",
-        "Hall: Mary",
-        "Emmanuelle",
         "Emmanuelle Sophie",
         "for playing",
         "Chancroid:",
@@ -99,12 +94,14 @@
         "Gobō,",
         "Gobō city",
         "May",
-        "the city"
+        "the city",
+        "Clifford",
+        "The George",
+        "historic house",
+        "1874,",
+        "house"
     ],
     "edges": [
-        "Walz's --[music]--> mainly pop/soul",
-        "When --[young]--> Walz attended",
-        "Himno --[aguascalientes:]--> The Anthem",
         "Son --[morris]--> On: Son",
         "David --[geller]--> the Richard",
         "Simmons --[professor]--> Surgery the",
@@ -251,6 +248,9 @@
         "Empires --[the]--> Sands: Empires",
         "The --[montreal]--> Tapes: with",
         "Gobō, --[wakayama:]--> Gobō city",
-        "May --[2024,]--> the city"
+        "May --[2024,]--> the city",
+        "Clifford --[house:]--> The George",
+        "Clifford --[house]--> historic house",
+        "1874, --[the]--> house"
     ]
 }
