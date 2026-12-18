@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Emmanuelle Sophie",
-        "for playing",
-        "Chancroid:",
-        "bacterial sexually",
         "Songs",
         "Songs Remember",
         "recording had",
@@ -99,11 +95,13 @@
         "The George",
         "historic house",
         "1874,",
-        "house"
+        "house",
+        "Weby:",
+        "radio station",
+        "Licensed",
+        "Florida, United"
     ],
     "edges": [
-        "Son --[morris]--> On: Son",
-        "David --[geller]--> the Richard",
         "Simmons --[professor]--> Surgery the",
         "Pristinamycin --[iia:]--> Pristinamycin IIA",
         "Member --[the]--> streptogramin group",
@@ -251,6 +249,8 @@
         "May --[2024,]--> the city",
         "Clifford --[house:]--> The George",
         "Clifford --[house]--> historic house",
-        "1874, --[the]--> house"
+        "1874, --[the]--> house",
+        "Weby: --[weby]--> radio station",
+        "Licensed --[milton,]--> Florida, United"
     ]
 }
