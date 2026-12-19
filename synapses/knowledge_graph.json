@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lise Olivier",
-        "the 2012",
         "Duchess Richmond",
         "Bravo",
         "Bravo November",
@@ -99,10 +97,11 @@
         "Aleksey Viktorovich",
         "Friula:",
         "genus orb-weaver",
-        "described"
+        "described",
+        "The",
+        "Peckham Rye:"
     ],
     "edges": [
-        "Multicanal --[(argentina):]--> Multicanal was",
         "Rainbow --[falls]--> Trail: The",
         "Chen --[bijun:]--> Chen Bijun",
         "Born --[into]--> prominent merchant",
@@ -251,6 +250,7 @@
         "Villa --[kerylos:]--> Villa Kerylos",
         "Aleksey --[gavrilovich:]--> Aleksey Viktorovich",
         "Friula: --[friula]--> genus orb-weaver",
-        "Was --[first]--> described"
+        "Was --[first]--> described",
+        "The --[ballad]--> Peckham Rye:"
     ]
 }
