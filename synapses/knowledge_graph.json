@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Duchess Richmond",
-        "Bravo",
         "Bravo November",
         "Lanslevillard:",
         "former commune",
@@ -99,10 +97,11 @@
         "genus orb-weaver",
         "described",
         "The",
-        "Peckham Rye:"
+        "Peckham Rye:",
+        "Marvin",
+        "Marvin Christopher"
     ],
     "edges": [
-        "Rainbow --[falls]--> Trail: The",
         "Chen --[bijun:]--> Chen Bijun",
         "Born --[into]--> prominent merchant",
         "2025 --[boston]--> Marathon: The",
@@ -251,6 +250,7 @@
         "Aleksey --[gavrilovich:]--> Aleksey Viktorovich",
         "Friula: --[friula]--> genus orb-weaver",
         "Was --[first]--> described",
-        "The --[ballad]--> Peckham Rye:"
+        "The --[ballad]--> Peckham Rye:",
+        "Marvin --[dienst:]--> Marvin Christopher"
     ]
 }
