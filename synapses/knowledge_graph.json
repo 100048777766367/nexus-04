@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "The Gaditano",
-        "along",
-        "Lise",
         "Lise Olivier",
         "the 2012",
         "Duchess Richmond",
@@ -99,11 +96,12 @@
         "Villa",
         "Villa Kerylos",
         "Aleksey",
-        "Aleksey Viktorovich"
+        "Aleksey Viktorovich",
+        "Friula:",
+        "genus orb-weaver",
+        "described"
     ],
     "edges": [
-        "Member --[the]--> streptogramin group",
-        "International --[monitoring]--> Team: The",
         "Multicanal --[(argentina):]--> Multicanal was",
         "Rainbow --[falls]--> Trail: The",
         "Chen --[bijun:]--> Chen Bijun",
@@ -251,6 +249,8 @@
         "Weby: --[weby]--> radio station",
         "Licensed --[milton,]--> Florida, United",
         "Villa --[kerylos:]--> Villa Kerylos",
-        "Aleksey --[gavrilovich:]--> Aleksey Viktorovich"
+        "Aleksey --[gavrilovich:]--> Aleksey Viktorovich",
+        "Friula: --[friula]--> genus orb-weaver",
+        "Was --[first]--> described"
     ]
 }
