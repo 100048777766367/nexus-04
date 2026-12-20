@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Alien",
-        "Alien 2004",
         "Walther",
         "(16J): The",
         "Tord",
@@ -99,10 +97,11 @@
         "Marvin Christopher",
         "Guápulo:",
         "district Quito,",
-        "was established"
+        "was established",
+        "Carpha",
+        "Carpha alpina,"
     ],
     "edges": [
-        "2025 --[boston]--> Marathon: The",
         "Non-metropolitan --[district:]--> Non-metropolitan districts,",
         "Blitzkid: --[blitzkid]--> American horror",
         "One --[the]--> leading proponents",
@@ -251,6 +250,7 @@
         "The --[ballad]--> Peckham Rye:",
         "Marvin --[dienst:]--> Marvin Christopher",
         "Guápulo: --[guápulo]--> district Quito,",
-        "The --[parish]--> was established"
+        "The --[parish]--> was established",
+        "Carpha --[alpina:]--> Carpha alpina,"
     ]
 }
