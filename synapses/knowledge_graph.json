@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Markus",
-        "Markus Ralser",
-        "His",
-        "research interest",
         "Also",
         "for",
         "Abingdon",
@@ -99,11 +95,13 @@
         "Diego",
         "(infielder): Diego",
         "Has",
-        "played"
+        "played",
+        "Oliver",
+        "Oliver Henry",
+        "Right-handed",
+        "and right-arm"
     ],
     "edges": [
-        "One --[the]--> leading proponents",
-        "Sklabiná: --[sklabiná]--> village and",
         "Department --[for]--> Business, Energy",
         "Fan --[yun]--> (politician): Fan",
         "Robbie --[russell]--> (footballer): Robert",
@@ -251,6 +249,8 @@
         "The --[parish]--> was established",
         "Carpha --[alpina:]--> Carpha alpina,",
         "Diego --[castillo]--> (infielder): Diego",
-        "Has --[previously]--> played"
+        "Has --[previously]--> played",
+        "Oliver --[saffell:]--> Oliver Henry",
+        "Right-handed --[batsman]--> and right-arm"
     ]
 }
