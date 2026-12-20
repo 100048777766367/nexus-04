@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Walther",
-        "(16J): The",
-        "Tord",
-        "Tord Göran",
         "Markus",
         "Markus Ralser",
         "His",
@@ -99,11 +95,13 @@
         "district Quito,",
         "was established",
         "Carpha",
-        "Carpha alpina,"
+        "Carpha alpina,",
+        "Diego",
+        "(infielder): Diego",
+        "Has",
+        "played"
     ],
     "edges": [
-        "Non-metropolitan --[district:]--> Non-metropolitan districts,",
-        "Blitzkid: --[blitzkid]--> American horror",
         "One --[the]--> leading proponents",
         "Sklabiná: --[sklabiná]--> village and",
         "Department --[for]--> Business, Energy",
@@ -251,6 +249,8 @@
         "Marvin --[dienst:]--> Marvin Christopher",
         "Guápulo: --[guápulo]--> district Quito,",
         "The --[parish]--> was established",
-        "Carpha --[alpina:]--> Carpha alpina,"
+        "Carpha --[alpina:]--> Carpha alpina,",
+        "Diego --[castillo]--> (infielder): Diego",
+        "Has --[previously]--> played"
     ]
 }
