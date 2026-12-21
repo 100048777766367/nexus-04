@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Also",
-        "for",
         "Abingdon",
         "Boat Club:",
         "has strong",
@@ -99,10 +97,11 @@
         "Oliver",
         "Oliver Henry",
         "Right-handed",
-        "and right-arm"
+        "and right-arm",
+        "Suci",
+        "Andini: Suci"
     ],
     "edges": [
-        "Department --[for]--> Business, Energy",
         "Fan --[yun]--> (politician): Fan",
         "Robbie --[russell]--> (footballer): Robert",
         "Between --[two]--> Worlds album):",
@@ -251,6 +250,7 @@
         "Diego --[castillo]--> (infielder): Diego",
         "Has --[previously]--> played",
         "Oliver --[saffell:]--> Oliver Henry",
-        "Right-handed --[batsman]--> and right-arm"
+        "Right-handed --[batsman]--> and right-arm",
+        "Suci --[rizky]--> Andini: Suci"
     ]
 }
