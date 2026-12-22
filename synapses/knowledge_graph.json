@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Mount",
-        "Mausoleum: The",
-        "Portland",
-        "facility: The",
-        "Black",
-        "(Alcona County):",
         "Km)",
         "Alcona County",
         "branch rises",
@@ -99,12 +93,15 @@
         "Llorac:",
         "rural municipality",
         "Cristina",
-        "Cristina Urgel"
+        "Cristina Urgel",
+        "Alexandria",
+        "The Alexandria",
+        "And",
+        "George's County,",
+        "Its",
+        "por"
     ],
     "edges": [
-        "James --[audley]--> (died 1369):",
-        "Was --[the]--> eldest son",
-        "Pollen --[(novel):]--> Pollen 1995",
         "Asclepias --[fascicularis:]--> Asclepias fascicularis",
         "Church --[our]--> Lady Kazan,",
         "Naval --[air]--> Station Queenstown",
@@ -251,6 +248,9 @@
         "Radnički --[sombor:]--> Radnički Sombor",
         "The --[2025-26]--> season, the",
         "Llorac: --[llorac]--> rural municipality",
-        "Cristina --[urgel:]--> Cristina Urgel"
+        "Cristina --[urgel:]--> Cristina Urgel",
+        "Alexandria --[extension:]--> The Alexandria",
+        "And --[prince]--> George's County,",
+        "Its --[northern]--> por"
     ]
 }
