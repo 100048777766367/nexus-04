@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Her",
-        "were noted",
         "Mount",
         "Mausoleum: The",
         "Portland",
@@ -99,10 +97,11 @@
         "Radnički Sombor",
         "season, the",
         "Llorac:",
-        "rural municipality"
+        "rural municipality",
+        "Cristina",
+        "Cristina Urgel"
     ],
     "edges": [
-        "The --[album]--> was recorded",
         "James --[audley]--> (died 1369):",
         "Was --[the]--> eldest son",
         "Pollen --[(novel):]--> Pollen 1995",
@@ -251,6 +250,7 @@
         "Suci --[rizky]--> Andini: Suci",
         "Radnički --[sombor:]--> Radnički Sombor",
         "The --[2025-26]--> season, the",
-        "Llorac: --[llorac]--> rural municipality"
+        "Llorac: --[llorac]--> rural municipality",
+        "Cristina --[urgel:]--> Cristina Urgel"
     ]
 }
