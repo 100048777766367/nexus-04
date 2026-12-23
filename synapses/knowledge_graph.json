@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Km)",
-        "Alcona County",
-        "branch rises",
-        "Cladaster:",
         "genus echinoderms",
         "Scy-chazelles:",
         "built Mont",
@@ -99,11 +95,13 @@
         "And",
         "George's County,",
         "Its",
-        "por"
+        "por",
+        "Dysschema",
+        "Dysschema mariamne",
+        "Found",
+        "and Guatema"
     ],
     "edges": [
-        "Asclepias --[fascicularis:]--> Asclepias fascicularis",
-        "Church --[our]--> Lady Kazan,",
         "Naval --[air]--> Station Queenstown",
         "Nas --[queenstown]--> was",
         "Lake --[hawassa:]--> Lake Hawassa",
@@ -251,6 +249,8 @@
         "Cristina --[urgel:]--> Cristina Urgel",
         "Alexandria --[extension:]--> The Alexandria",
         "And --[prince]--> George's County,",
-        "Its --[northern]--> por"
+        "Its --[northern]--> por",
+        "Dysschema --[mariamne:]--> Dysschema mariamne",
+        "Found --[mexico]--> and Guatema"
     ]
 }
