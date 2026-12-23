@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "genus echinoderms",
-        "Scy-chazelles:",
-        "built Mont",
-        "2020",
         "East storms:",
         "Balmaceda",
         "Balmaceda genus",
@@ -99,11 +95,13 @@
         "Dysschema",
         "Dysschema mariamne",
         "Found",
-        "and Guatema"
+        "and Guatema",
+        "Worden,",
+        "Worden unincorporated",
+        "Located",
+        "miles west"
     ],
     "edges": [
-        "Naval --[air]--> Station Queenstown",
-        "Nas --[queenstown]--> was",
         "Lake --[hawassa:]--> Lake Hawassa",
         "Stan --[van]--> Dijck: Stan",
         "Furman --[was]--> American politician",
@@ -251,6 +249,8 @@
         "And --[prince]--> George's County,",
         "Its --[northern]--> por",
         "Dysschema --[mariamne:]--> Dysschema mariamne",
-        "Found --[mexico]--> and Guatema"
+        "Found --[mexico]--> and Guatema",
+        "Worden, --[kansas:]--> Worden unincorporated",
+        "Located --[seven]--> miles west"
     ]
 }
