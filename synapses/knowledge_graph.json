@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "East storms:",
-        "Balmaceda",
         "Balmaceda genus",
         "Greg",
         "(American musician):",
@@ -99,10 +97,11 @@
         "Worden,",
         "Worden unincorporated",
         "Located",
-        "miles west"
+        "miles west",
+        "Galbites:",
+        "genus mostly"
     ],
     "edges": [
-        "Lake --[hawassa:]--> Lake Hawassa",
         "Stan --[van]--> Dijck: Stan",
         "Furman --[was]--> American politician",
         "Szczygłowice: --[szczygłowice]--> dzielnica Knurów",
@@ -251,6 +250,7 @@
         "Dysschema --[mariamne:]--> Dysschema mariamne",
         "Found --[mexico]--> and Guatema",
         "Worden, --[kansas:]--> Worden unincorporated",
-        "Located --[seven]--> miles west"
+        "Located --[seven]--> miles west",
+        "Galbites: --[galbites]--> genus mostly"
     ]
 }
