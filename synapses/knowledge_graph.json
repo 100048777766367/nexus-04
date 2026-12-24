@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Koichi",
-        "(politician): Koichi",
         "Bolinopsis",
         "Bolinopsis infundibulum,",
         "Texas",
@@ -99,10 +97,11 @@
         "Salmah:",
         "Siti Salmah",
         "Her",
-        "career spann"
+        "career spann",
+        "Rocky",
+        "Raquel \"Rocky\""
     ],
     "edges": [
-        "Szczygłowice: --[szczygłowice]--> dzielnica Knurów",
         "Cepeda --[mora:]--> Cepeda Mora",
         "Ağcin, --[adıyaman:]--> Ağcin village",
         "The --[village]--> had population",
@@ -251,6 +250,7 @@
         "Located --[seven]--> miles west",
         "Galbites: --[galbites]--> genus mostly",
         "Salmah: --[nji]--> Siti Salmah",
-        "Her --[varied]--> career spann"
+        "Her --[varied]--> career spann",
+        "Rocky --[rodríguez:]--> Raquel \"Rocky\""
     ]
 }
