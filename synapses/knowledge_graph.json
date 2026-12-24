@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bolinopsis",
-        "Bolinopsis infundibulum,",
         "Texas",
         "and Human",
         "Hard",
@@ -99,10 +97,11 @@
         "Her",
         "career spann",
         "Rocky",
-        "Raquel \"Rocky\""
+        "Raquel \"Rocky\"",
+        "Danielle",
+        "Danielle \"Dani\""
     ],
     "edges": [
-        "Cepeda --[mora:]--> Cepeda Mora",
         "Ağcin, --[adıyaman:]--> Ağcin village",
         "The --[village]--> had population",
         "National --[parks]--> the United",
@@ -251,6 +250,7 @@
         "Galbites: --[galbites]--> genus mostly",
         "Salmah: --[nji]--> Siti Salmah",
         "Her --[varied]--> career spann",
-        "Rocky --[rodríguez:]--> Raquel \"Rocky\""
+        "Rocky --[rodríguez:]--> Raquel \"Rocky\"",
+        "Danielle --[baptiste:]--> Danielle \"Dani\""
     ]
 }
