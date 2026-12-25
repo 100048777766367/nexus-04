@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Texas",
-        "and Human",
         "Hard",
         "Hard Grind",
         "Peak",
@@ -99,10 +97,11 @@
         "Rocky",
         "Raquel \"Rocky\"",
         "Danielle",
-        "Danielle \"Dani\""
+        "Danielle \"Dani\"",
+        "Aku",
+        "Veli-Matti \"Aku\""
     ],
     "edges": [
-        "Ağcin, --[adıyaman:]--> Ağcin village",
         "The --[village]--> had population",
         "National --[parks]--> the United",
         "Joseph --[mellor]--> Hanson: Joseph",
@@ -251,6 +250,7 @@
         "Salmah: --[nji]--> Siti Salmah",
         "Her --[varied]--> career spann",
         "Rocky --[rodríguez:]--> Raquel \"Rocky\"",
-        "Danielle --[baptiste:]--> Danielle \"Dani\""
+        "Danielle --[baptiste:]--> Danielle \"Dani\"",
+        "Aku --[partanen:]--> Veli-Matti \"Aku\""
     ]
 }
