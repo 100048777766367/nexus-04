@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hard",
-        "Hard Grind",
         "Peak",
         "The Peak",
         "Sultanpur",
@@ -99,10 +97,11 @@
         "Danielle",
         "Danielle \"Dani\"",
         "Aku",
-        "Veli-Matti \"Aku\""
+        "Veli-Matti \"Aku\"",
+        "Mexibús:",
+        "bus rapid"
     ],
     "edges": [
-        "The --[village]--> had population",
         "National --[parks]--> the United",
         "Joseph --[mellor]--> Hanson: Joseph",
         "Rievaulx: --[rievaulx]--> small village",
@@ -251,6 +250,7 @@
         "Her --[varied]--> career spann",
         "Rocky --[rodríguez:]--> Raquel \"Rocky\"",
         "Danielle --[baptiste:]--> Danielle \"Dani\"",
-        "Aku --[partanen:]--> Veli-Matti \"Aku\""
+        "Aku --[partanen:]--> Veli-Matti \"Aku\"",
+        "Mexibús: --[mexibús]--> bus rapid"
     ]
 }
