@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Peak",
-        "The Peak",
-        "Sultanpur",
-        "Sultanpur Jala",
         "2011,",
         "populatio",
         "Roland-benoît",
@@ -99,11 +95,13 @@
         "Aku",
         "Veli-Matti \"Aku\"",
         "Mexibús:",
-        "bus rapid"
+        "bus rapid",
+        "Finnegan's",
+        "Finnegan's Ball",
+        "Hogan",
+        "starring Blanche"
     ],
     "edges": [
-        "National --[parks]--> the United",
-        "Joseph --[mellor]--> Hanson: Joseph",
         "Rievaulx: --[rievaulx]--> small village",
         "Perth --[amboy]--> Refinery: The",
         "Between --[convery]--> Boulevard and",
@@ -251,6 +249,8 @@
         "Rocky --[rodríguez:]--> Raquel \"Rocky\"",
         "Danielle --[baptiste:]--> Danielle \"Dani\"",
         "Aku --[partanen:]--> Veli-Matti \"Aku\"",
-        "Mexibús: --[mexibús]--> bus rapid"
+        "Mexibús: --[mexibús]--> bus rapid",
+        "Finnegan's --[ball:]--> Finnegan's Ball",
+        "Hogan --[and]--> starring Blanche"
     ]
 }
