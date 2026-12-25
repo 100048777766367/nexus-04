@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "2011,",
-        "populatio",
-        "Roland-benoît",
         "Roland-Benoît Jomphe",
         "Macedonia",
         "2016 European",
@@ -99,11 +96,12 @@
         "Finnegan's",
         "Finnegan's Ball",
         "Hogan",
-        "starring Blanche"
+        "starring Blanche",
+        "Heart",
+        "debut extended",
+        "was released"
     ],
     "edges": [
-        "Rievaulx: --[rievaulx]--> small village",
-        "Perth --[amboy]--> Refinery: The",
         "Between --[convery]--> Boulevard and",
         "Been --[the]--> Future: Been",
         "Hankyu --[2300]--> series (2024):",
@@ -251,6 +249,8 @@
         "Aku --[partanen:]--> Veli-Matti \"Aku\"",
         "Mexibús: --[mexibús]--> bus rapid",
         "Finnegan's --[ball:]--> Finnegan's Ball",
-        "Hogan --[and]--> starring Blanche"
+        "Hogan --[and]--> starring Blanche",
+        "Heart --[the]--> debut extended",
+        "The --[mini-album]--> was released"
     ]
 }
