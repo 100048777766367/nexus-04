@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cells: Molecules",
-        "John",
         "(zoologist): John",
         "Was",
         "expert the",
@@ -99,10 +97,11 @@
         "Filipino comedy",
         "Asemonea",
         "Asemonea flava",
-        "was first"
+        "was first",
+        "Honda",
+        "The Honda"
     ],
     "edges": [
-        "Philip --[zandén:]--> Philip Zandén",
         "Has --[appeared]--> more than",
         "Richard --[garrett]--> Sons: Richard",
         "Their --[factory]--> was",
@@ -251,6 +250,7 @@
         "Reyes: --[ang]--> Dalawang Mrs",
         "Reyes --[2018]--> Filipino comedy",
         "Asemonea --[flava:]--> Asemonea flava",
-        "The --[spider]--> was first"
+        "The --[spider]--> was first",
+        "Honda --[cl500:]--> The Honda"
     ]
 }
