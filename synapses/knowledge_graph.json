@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Roland-Benoît Jomphe",
-        "Macedonia",
-        "2016 European",
-        "Story: His",
-        "About",
-        "emigrant",
         "Anatolia",
         "Merzifon: The",
         "Molecules",
@@ -99,12 +93,15 @@
         "starring Blanche",
         "Heart",
         "debut extended",
-        "was released"
+        "was released",
+        "Ang",
+        "Mrs",
+        "Reyes:",
+        "Dalawang Mrs",
+        "Reyes",
+        "Filipino comedy"
     ],
     "edges": [
-        "Between --[convery]--> Boulevard and",
-        "Been --[the]--> Future: Been",
-        "Hankyu --[2300]--> series (2024):",
         "Broadway --[junction]--> station: The",
         "Skipjack --[shad:]--> The skipjack",
         "Philip --[zandén:]--> Philip Zandén",
@@ -251,6 +248,9 @@
         "Finnegan's --[ball:]--> Finnegan's Ball",
         "Hogan --[and]--> starring Blanche",
         "Heart --[the]--> debut extended",
-        "The --[mini-album]--> was released"
+        "The --[mini-album]--> was released",
+        "Ang --[dalawang]--> Mrs",
+        "Reyes: --[ang]--> Dalawang Mrs",
+        "Reyes --[2018]--> Filipino comedy"
     ]
 }
