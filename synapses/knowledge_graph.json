@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "(zoologist): John",
-        "Was",
         "expert the",
         "Kidd-class",
         "The Kidd-class",
@@ -99,10 +97,11 @@
         "Asemonea flava",
         "was first",
         "Honda",
-        "The Honda"
+        "The Honda",
+        "Kara",
+        "2007–2010: Kara"
     ],
     "edges": [
-        "Has --[appeared]--> more than",
         "Richard --[garrett]--> Sons: Richard",
         "Their --[factory]--> was",
         "Perspective --[(geometry):]--> Two figures",
@@ -251,6 +250,7 @@
         "Reyes --[2018]--> Filipino comedy",
         "Asemonea --[flava:]--> Asemonea flava",
         "The --[spider]--> was first",
-        "Honda --[cl500:]--> The Honda"
+        "Honda --[cl500:]--> The Honda",
+        "Kara --[best]--> 2007–2010: Kara"
     ]
 }
