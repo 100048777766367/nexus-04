@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Anatolia",
-        "Merzifon: The",
-        "Molecules",
         "Cells: Molecules",
         "John",
         "(zoologist): John",
@@ -99,11 +96,12 @@
         "Reyes:",
         "Dalawang Mrs",
         "Reyes",
-        "Filipino comedy"
+        "Filipino comedy",
+        "Asemonea",
+        "Asemonea flava",
+        "was first"
     ],
     "edges": [
-        "Broadway --[junction]--> station: The",
-        "Skipjack --[shad:]--> The skipjack",
         "Philip --[zandén:]--> Philip Zandén",
         "Has --[appeared]--> more than",
         "Richard --[garrett]--> Sons: Richard",
@@ -251,6 +249,8 @@
         "The --[mini-album]--> was released",
         "Ang --[dalawang]--> Mrs",
         "Reyes: --[ang]--> Dalawang Mrs",
-        "Reyes --[2018]--> Filipino comedy"
+        "Reyes --[2018]--> Filipino comedy",
+        "Asemonea --[flava:]--> Asemonea flava",
+        "The --[spider]--> was first"
     ]
 }
