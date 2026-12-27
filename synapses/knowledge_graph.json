@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "expert the",
-        "Kidd-class",
         "The Kidd-class",
         "Empires",
         "Sands: Empires",
@@ -99,10 +97,11 @@
         "Honda",
         "The Honda",
         "Kara",
-        "2007–2010: Kara"
+        "2007–2010: Kara",
+        "Atmospheric-pressure",
+        "ionization: Atmospheric"
     ],
     "edges": [
-        "Richard --[garrett]--> Sons: Richard",
         "Their --[factory]--> was",
         "Perspective --[(geometry):]--> Two figures",
         "South --[east]--> Wales Corporate",
@@ -251,6 +250,7 @@
         "Asemonea --[flava:]--> Asemonea flava",
         "The --[spider]--> was first",
         "Honda --[cl500:]--> The Honda",
-        "Kara --[best]--> 2007–2010: Kara"
+        "Kara --[best]--> 2007–2010: Kara",
+        "Atmospheric-pressure --[chemical]--> ionization: Atmospheric"
     ]
 }
