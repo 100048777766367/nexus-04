@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "The Kidd-class",
         "Empires",
         "Sands: Empires",
         "Tapes: with",
@@ -99,10 +98,10 @@
         "Kara",
         "2007–2010: Kara",
         "Atmospheric-pressure",
-        "ionization: Atmospheric"
+        "ionization: Atmospheric",
+        "Horde: The"
     ],
     "edges": [
-        "Their --[factory]--> was",
         "Perspective --[(geometry):]--> Two figures",
         "South --[east]--> Wales Corporate",
         "Yeoman --[(f):]--> Yeoman (F)",
@@ -251,6 +250,7 @@
         "The --[spider]--> was first",
         "Honda --[cl500:]--> The Honda",
         "Kara --[best]--> 2007–2010: Kara",
-        "Atmospheric-pressure --[chemical]--> ionization: Atmospheric"
+        "Atmospheric-pressure --[chemical]--> ionization: Atmospheric",
+        "The --[savage]--> Horde: The"
     ]
 }
