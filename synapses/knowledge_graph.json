@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Tapes: with",
-        "Gobō,",
-        "Gobō city",
-        "May",
         "the city",
         "Clifford",
         "The George",
@@ -99,11 +95,13 @@
         "ionization: Atmospheric",
         "Horde: The",
         "Nexus-04:",
-        "bào quy"
+        "bào quy",
+        "Redcar",
+        "Formation: The",
+        "Part",
+        "Lias Group,"
     ],
     "edges": [
-        "Perspective --[(geometry):]--> Two figures",
-        "South --[east]--> Wales Corporate",
         "Yeoman --[(f):]--> Yeoman (F)",
         "Naval --[reserve]--> during World",
         "The --[first]--> Yeoman (F)",
@@ -251,6 +249,8 @@
         "Honda --[cl500:]--> The Honda",
         "Kara --[best]--> 2007–2010: Kara",
         "Atmospheric-pressure --[chemical]--> ionization: Atmospheric",
-        "The --[savage]--> Horde: The"
+        "The --[savage]--> Horde: The",
+        "Redcar --[mudstone]--> Formation: The",
+        "Part --[the]--> Lias Group,"
     ]
 }
