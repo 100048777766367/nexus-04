@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "the city",
-        "Clifford",
-        "The George",
-        "historic house",
         "1874,",
         "house",
         "Weby:",
@@ -99,11 +95,13 @@
         "Redcar",
         "Formation: The",
         "Part",
-        "Lias Group,"
+        "Lias Group,",
+        "Michelangelo",
+        "book): Michelangelo",
+        "Covers",
+        "life, from"
     ],
     "edges": [
-        "Yeoman --[(f):]--> Yeoman (F)",
-        "Naval --[reserve]--> during World",
         "The --[first]--> Yeoman (F)",
         "Taste --[the]--> Sin: Taste",
         "Satan --[takes]--> Holiday (band):",
@@ -251,6 +249,8 @@
         "Atmospheric-pressure --[chemical]--> ionization: Atmospheric",
         "The --[savage]--> Horde: The",
         "Redcar --[mudstone]--> Formation: The",
-        "Part --[the]--> Lias Group,"
+        "Part --[the]--> Lias Group,",
+        "Michelangelo --[(stanley]--> book): Michelangelo",
+        "Covers --[michelangelo's]--> life, from"
     ]
 }
