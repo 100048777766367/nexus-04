@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Weby:",
-        "radio station",
         "Licensed",
         "Florida, United",
         "Villa",
@@ -99,10 +97,11 @@
         "Covers",
         "life, from",
         "Talcott,",
-        "Virginia: Talcott"
+        "Virginia: Talcott",
+        "Dithiobutylamine:",
+        "(DTBA) reducing"
     ],
     "edges": [
-        "Taste --[the]--> Sin: Taste",
         "Satan --[takes]--> Holiday (band):",
         "X-man --[(game]--> show): X-Man",
         "Fiat --[500x:]--> The Fiat",
@@ -251,6 +250,7 @@
         "Part --[the]--> Lias Group,",
         "Michelangelo --[(stanley]--> book): Michelangelo",
         "Covers --[michelangelo's]--> life, from",
-        "Talcott, --[west]--> Virginia: Talcott"
+        "Talcott, --[west]--> Virginia: Talcott",
+        "Dithiobutylamine: --[dithiobutylamine]--> (DTBA) reducing"
     ]
 }
