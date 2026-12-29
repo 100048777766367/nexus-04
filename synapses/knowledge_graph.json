@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Licensed",
-        "Florida, United",
-        "Villa",
         "Villa Kerylos",
         "Aleksey",
         "Aleksey Viktorovich",
@@ -99,11 +96,12 @@
         "Talcott,",
         "Virginia: Talcott",
         "Dithiobutylamine:",
-        "(DTBA) reducing"
+        "(DTBA) reducing",
+        "Simpsonville,",
+        "Simpsonville home",
+        "west"
     ],
     "edges": [
-        "Satan --[takes]--> Holiday (band):",
-        "X-man --[(game]--> show): X-Man",
         "Fiat --[500x:]--> The Fiat",
         "Hms --[santa]--> Margarita: HMS",
         "She --[had]--> been built",
@@ -251,6 +249,8 @@
         "Michelangelo --[(stanley]--> book): Michelangelo",
         "Covers --[michelangelo's]--> life, from",
         "Talcott, --[west]--> Virginia: Talcott",
-        "Dithiobutylamine: --[dithiobutylamine]--> (DTBA) reducing"
+        "Dithiobutylamine: --[dithiobutylamine]--> (DTBA) reducing",
+        "Simpsonville, --[kentucky:]--> Simpsonville home",
+        "Located --[miles]--> west"
     ]
 }
