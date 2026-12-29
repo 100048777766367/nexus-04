@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "1874,",
-        "house",
         "Weby:",
         "radio station",
         "Licensed",
@@ -99,10 +97,11 @@
         "Michelangelo",
         "book): Michelangelo",
         "Covers",
-        "life, from"
+        "life, from",
+        "Talcott,",
+        "Virginia: Talcott"
     ],
     "edges": [
-        "The --[first]--> Yeoman (F)",
         "Taste --[the]--> Sin: Taste",
         "Satan --[takes]--> Holiday (band):",
         "X-man --[(game]--> show): X-Man",
@@ -251,6 +250,7 @@
         "Redcar --[mudstone]--> Formation: The",
         "Part --[the]--> Lias Group,",
         "Michelangelo --[(stanley]--> book): Michelangelo",
-        "Covers --[michelangelo's]--> life, from"
+        "Covers --[michelangelo's]--> life, from",
+        "Talcott, --[west]--> Virginia: Talcott"
     ]
 }
