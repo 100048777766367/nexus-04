@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Aleksey Viktorovich",
-        "Friula:",
         "genus orb-weaver",
         "described",
         "The",
@@ -99,10 +97,11 @@
         "Simpsonville home",
         "west",
         "Anti-recidivism",
-        "The Anti-Recidivism"
+        "The Anti-Recidivism",
+        "Bell:",
+        "Harris Bell"
     ],
     "edges": [
-        "Hms --[santa]--> Margarita: HMS",
         "She --[had]--> been built",
         "Ernakulam --[junction]--> railway station:",
         "Reda --[mansour:]--> Reda Mansour",
@@ -251,6 +250,7 @@
         "Dithiobutylamine: --[dithiobutylamine]--> (DTBA) reducing",
         "Simpsonville, --[kentucky:]--> Simpsonville home",
         "Located --[miles]--> west",
-        "Anti-recidivism --[coalition:]--> The Anti-Recidivism"
+        "Anti-recidivism --[coalition:]--> The Anti-Recidivism",
+        "Bell: --[tyree]--> Harris Bell"
     ]
 }
