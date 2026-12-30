@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Villa Kerylos",
-        "Aleksey",
         "Aleksey Viktorovich",
         "Friula:",
         "genus orb-weaver",
@@ -99,10 +97,11 @@
         "(DTBA) reducing",
         "Simpsonville,",
         "Simpsonville home",
-        "west"
+        "west",
+        "Anti-recidivism",
+        "The Anti-Recidivism"
     ],
     "edges": [
-        "Fiat --[500x:]--> The Fiat",
         "Hms --[santa]--> Margarita: HMS",
         "She --[had]--> been built",
         "Ernakulam --[junction]--> railway station:",
@@ -251,6 +250,7 @@
         "Talcott, --[west]--> Virginia: Talcott",
         "Dithiobutylamine: --[dithiobutylamine]--> (DTBA) reducing",
         "Simpsonville, --[kentucky:]--> Simpsonville home",
-        "Located --[miles]--> west"
+        "Located --[miles]--> west",
+        "Anti-recidivism --[coalition:]--> The Anti-Recidivism"
     ]
 }
