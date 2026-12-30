@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "genus orb-weaver",
         "described",
         "The",
         "Peckham Rye:",
@@ -99,10 +98,10 @@
         "Anti-recidivism",
         "The Anti-Recidivism",
         "Bell:",
-        "Harris Bell"
+        "Harris Bell",
+        "Elephant: The"
     ],
     "edges": [
-        "She --[had]--> been built",
         "Ernakulam --[junction]--> railway station:",
         "Reda --[mansour:]--> Reda Mansour",
         "Has --[published]--> three books",
@@ -251,6 +250,7 @@
         "Simpsonville, --[kentucky:]--> Simpsonville home",
         "Located --[miles]--> west",
         "Anti-recidivism --[coalition:]--> The Anti-Recidivism",
-        "Bell: --[tyree]--> Harris Bell"
+        "Bell: --[tyree]--> Harris Bell",
+        "The --[greeneyed]--> Elephant: The"
     ]
 }
