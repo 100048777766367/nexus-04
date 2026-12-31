@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "described",
-        "The",
         "Peckham Rye:",
         "Marvin",
         "Marvin Christopher",
@@ -99,10 +97,11 @@
         "The Anti-Recidivism",
         "Bell:",
         "Harris Bell",
-        "Elephant: The"
+        "Elephant: The",
+        "Jerònima",
+        "Jerònima Muntanyola,"
     ],
     "edges": [
-        "Ernakulam --[junction]--> railway station:",
         "Reda --[mansour:]--> Reda Mansour",
         "Has --[published]--> three books",
         "Septet: --[the]--> Story Hong",
@@ -251,6 +250,7 @@
         "Located --[miles]--> west",
         "Anti-recidivism --[coalition:]--> The Anti-Recidivism",
         "Bell: --[tyree]--> Harris Bell",
-        "The --[greeneyed]--> Elephant: The"
+        "The --[greeneyed]--> Elephant: The",
+        "Jerònima --[muntanyola:]--> Jerònima Muntanyola,"
     ]
 }
