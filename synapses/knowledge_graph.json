@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Peckham Rye:",
-        "Marvin",
         "Marvin Christopher",
         "Guápulo:",
         "district Quito,",
@@ -99,10 +97,11 @@
         "Harris Bell",
         "Elephant: The",
         "Jerònima",
-        "Jerònima Muntanyola,"
+        "Jerònima Muntanyola,",
+        "Paul's",
+        "Auckland: Paul's"
     ],
     "edges": [
-        "Reda --[mansour:]--> Reda Mansour",
         "Has --[published]--> three books",
         "Septet: --[the]--> Story Hong",
         "Mate --[dick:]--> Mate Dick",
@@ -251,6 +250,7 @@
         "Anti-recidivism --[coalition:]--> The Anti-Recidivism",
         "Bell: --[tyree]--> Harris Bell",
         "The --[greeneyed]--> Elephant: The",
-        "Jerònima --[muntanyola:]--> Jerònima Muntanyola,"
+        "Jerònima --[muntanyola:]--> Jerònima Muntanyola,",
+        "Paul's --[church,]--> Auckland: Paul's"
     ]
 }
