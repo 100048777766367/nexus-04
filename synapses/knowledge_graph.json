@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Diego",
-        "(infielder): Diego",
         "Has",
         "played",
         "Oliver",
@@ -99,10 +97,11 @@
         "Matsuji",
         "Matsuji Nakaizumi",
         "2014",
-        "member the"
+        "member the",
+        "John",
+        "Rifleman John"
     ],
     "edges": [
-        "Was --[based]--> his prospecting",
         "Bessie --[beatty:]--> Elizabeth Mary",
         "Maria --[alessandra]--> Sandulli: Maria",
         "She --[has]--> been judge",
@@ -251,6 +250,7 @@
         "Paul's --[church,]--> Auckland: Paul's",
         "Stickman --[soccer:]--> Stickman Soccer",
         "Matsuji --[nakaizumi:]--> Matsuji Nakaizumi",
-        "2014 --[served]--> member the"
+        "2014 --[served]--> member the",
+        "John --[beeley:]--> Rifleman John"
     ]
 }
