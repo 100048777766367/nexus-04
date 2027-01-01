@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Marvin Christopher",
-        "Guápulo:",
         "district Quito,",
         "was established",
         "Carpha",
@@ -99,10 +97,11 @@
         "Jerònima",
         "Jerònima Muntanyola,",
         "Paul's",
-        "Auckland: Paul's"
+        "Auckland: Paul's",
+        "Stickman",
+        "Stickman Soccer"
     ],
     "edges": [
-        "Has --[published]--> three books",
         "Septet: --[the]--> Story Hong",
         "Mate --[dick:]--> Mate Dick",
         "Was --[based]--> his prospecting",
@@ -251,6 +250,7 @@
         "Bell: --[tyree]--> Harris Bell",
         "The --[greeneyed]--> Elephant: The",
         "Jerònima --[muntanyola:]--> Jerònima Muntanyola,",
-        "Paul's --[church,]--> Auckland: Paul's"
+        "Paul's --[church,]--> Auckland: Paul's",
+        "Stickman --[soccer:]--> Stickman Soccer"
     ]
 }
