@@ -3,38 +3,38 @@
     "node_dna": {
         "identity": "100048777766367/nexus-04",
         "generation": "F4_FRACTAL_MITOSIS_NEXUS",
-        "generation_epoch": 273,
+        "generation_epoch": 274,
         "architecture": "Nexus04_Recursive_Mitosis",
-        "prev_cid": "2c057d05fbe2d9ac9f978c7fab1fafc86c260fe6a14e6689de3a59b01e0598cbc3b6ef3077bfbdd4287f9ee9ef40f29d9148e9afc1160a21e61951868ee2967b"
+        "prev_cid": "f864d180b61e6fa489df0fbfe82437c6e95cd56b61238f3b9938f7c9b35534e0ad0b37dc4755976312ee1cfb50806b8eeb6110f662c8cc4511fbb996ac533ce1"
     },
-    "generation_epoch": 273,
-    "timestamp": 1798766897,
-    "decision": 0.5,
+    "generation_epoch": 274,
+    "timestamp": 1798808276,
+    "decision": 0.4975,
     "command_pulse": [
-        0.5,
-        0.5
+        0.4975,
+        0.5025
     ],
     "features": [
-        0.5,
-        0.5
+        0.4975,
+        0.5025
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.75,
+            "sensitivity": 0.7462,
             "attention_gate": "low"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5,
-                0.5
+                0.4975,
+                0.5025
             ],
-            "intensity": 0.0
+            "intensity": 0.005
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0
+            "bias_shift": -0.0025
         }
     },
     "gossip_network": [
@@ -53,5 +53,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "f864d180b61e6fa489df0fbfe82437c6e95cd56b61238f3b9938f7c9b35534e0ad0b37dc4755976312ee1cfb50806b8eeb6110f662c8cc4511fbb996ac533ce1"
+    "quantum_cid": "f4c4fcb3443865a4ee8f10ba549dbacdecc4942a86248c72d11ee500caa4c5aa5eb88be302accb646417eb307608f5e0295be2270b546c34a6639e0e8bf4118b"
 }

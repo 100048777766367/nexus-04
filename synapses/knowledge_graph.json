@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "district Quito,",
-        "was established",
-        "Carpha",
-        "Carpha alpina,",
         "Diego",
         "(infielder): Diego",
         "Has",
@@ -99,11 +95,13 @@
         "Paul's",
         "Auckland: Paul's",
         "Stickman",
-        "Stickman Soccer"
+        "Stickman Soccer",
+        "Matsuji",
+        "Matsuji Nakaizumi",
+        "2014",
+        "member the"
     ],
     "edges": [
-        "Septet: --[the]--> Story Hong",
-        "Mate --[dick:]--> Mate Dick",
         "Was --[based]--> his prospecting",
         "Bessie --[beatty:]--> Elizabeth Mary",
         "Maria --[alessandra]--> Sandulli: Maria",
@@ -251,6 +249,8 @@
         "The --[greeneyed]--> Elephant: The",
         "Jerònima --[muntanyola:]--> Jerònima Muntanyola,",
         "Paul's --[church,]--> Auckland: Paul's",
-        "Stickman --[soccer:]--> Stickman Soccer"
+        "Stickman --[soccer:]--> Stickman Soccer",
+        "Matsuji --[nakaizumi:]--> Matsuji Nakaizumi",
+        "2014 --[served]--> member the"
     ]
 }
