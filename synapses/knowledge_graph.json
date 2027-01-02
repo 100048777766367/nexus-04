@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Suci",
-        "Andini: Suci",
         "Radnički",
         "Radnički Sombor",
         "season, the",
@@ -99,10 +97,11 @@
         "Georg",
         "Habsburg: Georg",
         "Referred",
-        "Georg Habsburg-Lothringen"
+        "Georg Habsburg-Lothringen",
+        "Roman",
+        "Diocese Dolia:"
     ],
     "edges": [
-        "Hoffman's --[playland:]--> Hoffman's Playland",
         "Bebearia --[laetitioides:]--> Bebearia laetitioides",
         "Found --[the]--> eastern part",
         "California --[department]--> Insurance: The",
@@ -251,6 +250,7 @@
         "John --[beeley:]--> Rifleman John",
         "2014–15 --[notre]--> Dame Fighting",
         "Georg --[von]--> Habsburg: Georg",
-        "Referred --[austria]--> Georg Habsburg-Lothringen"
+        "Referred --[austria]--> Georg Habsburg-Lothringen",
+        "Roman --[catholic]--> Diocese Dolia:"
     ]
 }
