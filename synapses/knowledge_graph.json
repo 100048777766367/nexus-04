@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Oliver",
-        "Oliver Henry",
-        "Right-handed",
-        "and right-arm",
         "Suci",
         "Andini: Suci",
         "Radnički",
@@ -99,11 +95,13 @@
         "John",
         "Rifleman John",
         "2014–15",
-        "Dame Fighting"
+        "Dame Fighting",
+        "Georg",
+        "Habsburg: Georg",
+        "Referred",
+        "Georg Habsburg-Lothringen"
     ],
     "edges": [
-        "Maria --[alessandra]--> Sandulli: Maria",
-        "She --[has]--> been judge",
         "Hoffman's --[playland:]--> Hoffman's Playland",
         "Bebearia --[laetitioides:]--> Bebearia laetitioides",
         "Found --[the]--> eastern part",
@@ -251,6 +249,8 @@
         "Matsuji --[nakaizumi:]--> Matsuji Nakaizumi",
         "2014 --[served]--> member the",
         "John --[beeley:]--> Rifleman John",
-        "2014–15 --[notre]--> Dame Fighting"
+        "2014–15 --[notre]--> Dame Fighting",
+        "Georg --[von]--> Habsburg: Georg",
+        "Referred --[austria]--> Georg Habsburg-Lothringen"
     ]
 }
