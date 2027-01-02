@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Has",
-        "played",
         "Oliver",
         "Oliver Henry",
         "Right-handed",
@@ -99,10 +97,11 @@
         "2014",
         "member the",
         "John",
-        "Rifleman John"
+        "Rifleman John",
+        "2014–15",
+        "Dame Fighting"
     ],
     "edges": [
-        "Bessie --[beatty:]--> Elizabeth Mary",
         "Maria --[alessandra]--> Sandulli: Maria",
         "She --[has]--> been judge",
         "Hoffman's --[playland:]--> Hoffman's Playland",
@@ -251,6 +250,7 @@
         "Stickman --[soccer:]--> Stickman Soccer",
         "Matsuji --[nakaizumi:]--> Matsuji Nakaizumi",
         "2014 --[served]--> member the",
-        "John --[beeley:]--> Rifleman John"
+        "John --[beeley:]--> Rifleman John",
+        "2014–15 --[notre]--> Dame Fighting"
     ]
 }
